@@ -13,12 +13,12 @@
     <img src="../icon.png" alt="">
     <h1>My Flight<br>Privacy Policy</h1>
   </header>
-  <p class="sub">Last updated: November 17, 2026</p>
+  <p class="sub">Last updated: December 20, 2026</p>
   <p class="lang"><a href="../privacy.html" lang="ja">日本語</a> ・ <a href="support.html">Support</a></p>
 
   <section>
     <h2>Overview</h2>
-    <p>My Flight (“the App”) reads flights from airline booking screenshots, emails, boarding passes and e-ticket receipts, also reads Shinkansen and limited express, hotel and rental car bookings from their booking emails, and shows them together. Neither the developer nor any third party collects your personal information. All reading happens on your device, and flight information is stored on your device.</p>
+    <p>My Flight (“the App”) reads flights from airline booking screenshots, emails, boarding passes and e-ticket receipts, also reads Shinkansen and limited express, hotel and rental car bookings from their booking emails, and shows them together. Neither the developer nor any third party collects your personal information. All reading happens on your device, and flight information is stored on your device and in your own iCloud.</p>
   </section>
 
   <section>
@@ -37,22 +37,30 @@
     <h2>What is stored on your device</h2>
     <ul>
       <li>Flight, train, hotel and rental car information (the items above and notes) and Wallet boarding pass files</li>
-      <li>The URL of the hotel or rental car booking page and the cancellation policy (stored only on this device and never sent to iCloud, because the URL may allow changing the booking)</li>
+      <li>The URL of the hotel or rental car booking page and the cancellation policy (never sent to your family, because the URL may allow changing the booking)</li>
+      <li>Check-in codes for hotels and rental cars, and photos such as QR codes that you choose or paste (never sent to your family)</li>
+      <li>New departure and arrival times from delay notice emails</li>
       <li>Names you enter for yourself and your family, booking names (English and katakana), birthdays, frequent flyer numbers, the colors that tell people apart in the list, and reminder settings</li>
       <li>Payment deadlines written in booking e-mails (not sent when sharing with family)</li>
-      <li>Your passport number and expiration date are stored only in this device’s keychain (they are not moved to other devices through iCloud Keychain or backups). Face ID is required to view them.</li>
+      <li>Your passport number and expiration date are stored in the keychain. While “Sync between iPhone and iPad” is on, they are also available on your own devices with the same Apple ID through iCloud Keychain (an Apple service, end-to-end encrypted). They are never sent to your family. Face ID is required to view them.</li>
     </ul>
     <p>These are kept in on-device storage shared by the App and its share extension. To show your next flight in the Home Screen and Lock Screen widgets, the flight number, date, route, times, seat and passengers of upcoming flights are also placed in on-device storage shared with the widget. If you also use FootPrints by the same developer, the flight number or train name, date, route (airports or stations) and times are also placed in on-device storage shared with FootPrints, to show your flights and trains in its trip plans.</p>
   </section>
 
   <section>
+    <h2>Sync between iPhone and iPad (iCloud)</h2>
+    <p>While “Sync between iPhone and iPad” in Share with Family is on (it is on by default), your flights, trains, hotels and rental cars, together with everything stored on your device above (including boarding pass files, check-in codes and photos, booking page URLs, cancellation policies, payment deadlines and bookings you chose not to share with family), are placed in the private database of your iCloud and synced between your iPhone and iPad with the same Apple ID. This is separate from family sharing; your family and anyone else, including the developer, cannot see it. When it is off, that device does not sync with iCloud.</p>
+  </section>
+
+  <section>
     <h2>Settings backup (iCloud)</h2>
-    <p>So that they can be restored if you delete and reinstall the App, the names of you and your family and each person’s details (booking names, birthdays, frequent flyer numbers and list colors) are also kept in your iCloud key-value storage (an Apple service). No one else, including the developer, can see them. Passport numbers are not included.</p>
+    <p>So that they can be restored if you delete and reinstall the App, the names of you and your family and each person’s details (booking names, birthdays, frequent flyer numbers and list colors) are also kept in your iCloud key-value storage (an Apple service). No one else, including the developer, can see them. Passport numbers are not included. These settings are also the same on your iPhone and iPad with the same Apple ID.</p>
   </section>
 
   <section>
     <h2>Sharing with family (iCloud)</h2>
-    <p>Only when you invite family with Share with Family, your flights, trains, hotels and rental cars (the information above, excluding boarding pass files, payment deadlines, booking page URLs and cancellation policies) are placed in the private database of your iCloud and shown read-only to the people you invite, using Apple’s iCloud sharing (CloudKit sharing). No one else, including the developer, can see them. Nothing is sent to iCloud until you start sharing. If you reinstall the App, Restore My Bookings from iCloud in Share with Family brings back what you placed in iCloud.</p>
+    <p>Only when you invite family with Share with Family, your flights, trains, hotels and rental cars (the information above, excluding boarding pass files, payment deadlines, booking page URLs, cancellation policies, and check-in codes and photos; bookings set to Don’t Share with Family are not sent, and are removed from the family share if sent before) are placed in the private database of your iCloud and shown read-only to the people you invite, using Apple’s iCloud sharing (CloudKit sharing). No one else, including the developer, can see them. Nothing is placed in the family share until you start sharing. If you reinstall the App, Restore My Bookings from iCloud in Share with Family brings back what you placed in iCloud.</p>
+    <p>Only if you turn on “Also send info about you and your family” (off by default), the name spellings (Latin letters and katakana), birthdays, frequent flyer numbers and list colors of you and your family are also shown to your family, so they can open bookings on airline websites. Passports are never sent. Turning it off removes the sent information from the family share.</p>
     <p>If family members share with you, their shared flights are stored on your device and shown. You can stop receiving them at any time, which removes the shared flights from your device.</p>
   </section>
 
@@ -60,12 +68,13 @@
     <h2>Airline apps and websites, booking pages</h2>
     <p>Only when you tap a button on a flight, the App opens the airline’s app or the airline’s booking page in an in-app browser. To find the booking, the booking reference, booking name, flight number, flight date and ticket number are entered into that page or its URL and sent to the airline. The airline’s privacy policy applies to its website.</p>
     <p>When you add a boarding pass to Wallet from the airline’s website, the same pass is also saved to the flight in the App.</p>
+    <p>When you tap Open in Safari on a flight, the values used to find the booking (booking reference, booking name, flight number, flight date and ticket number) are kept for 10 minutes in on-device storage that only the App and its Safari extension can read, and the extension enters them into the booking page of the ANA or JAL website opened in Safari. The extension runs only on the ANA and JAL booking pages (aswbe.ana.co.jp, booking.jal.co.jp); it does not read other pages or collect browsing history. It works only after you turn it on in Safari settings.</p>
     <p>When you tap View, Change or Cancel Booking on a hotel or rental car, the App opens the page written in the booking email. That company’s privacy policy applies to the page.</p>
   </section>
 
   <section>
     <h2>Flight status (FlightAware, optional)</h2>
-    <p>Only if you enter your own FlightAware AeroAPI key, the flight number and date of flights with missing times are sent to FlightAware to receive departure and arrival times and airports. Names and booking references are not sent. The key is stored in this device’s keychain. FlightAware’s privacy policy applies to FlightAware.</p>
+    <p>Only if you enter your own FlightAware AeroAPI key, the flight number and date of flights with missing times are sent to FlightAware to receive departure and arrival times and airports. Names and booking references are not sent. The key is stored in the keychain (while “Sync between iPhone and iPad” is on, it is also available on your own devices through iCloud Keychain). FlightAware’s privacy policy applies to FlightAware.</p>
   </section>
 
   <section>
@@ -77,7 +86,7 @@
     <h2>Network use</h2>
     <p>The App does not communicate with the developer’s servers, and contains no advertising, analytics or tracking. Network access occurs only in these cases:</p>
     <ul>
-      <li>When sharing flights with family, receiving shared flights, or backing up settings (your own iCloud)</li>
+      <li>When syncing between your iPhone and iPad, sharing flights with family, receiving shared flights, or backing up settings (your own iCloud)</li>
       <li>When opening an airline’s website or a hotel or rental car booking page (each company)</li>
       <li>When looking up flight status (FlightAware, only if you entered a key)</li>
     </ul>
@@ -85,7 +94,7 @@
 
   <section>
     <h2>Deleting data</h2>
-    <p>Flight information is on your device and is deleted when you delete the App. Flights placed in iCloud for sharing can be removed by stopping sharing in Share with Family, or in Settings &gt; [your name] &gt; iCloud &gt; Manage Storage (deleting the App’s data there also removes the settings backup).</p>
+    <p>Flight information is on your device and is deleted when you delete the App. Flights placed in iCloud for syncing between your iPhone and iPad or for sharing can be removed by stopping sharing in Share with Family, or in Settings &gt; [your name] &gt; iCloud &gt; Manage Storage (deleting the App’s data there also removes the settings backup).</p>
   </section>
 
   <section>
