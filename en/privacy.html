@@ -13,7 +13,7 @@
     <img src="../icon.png" alt="">
     <h1>My Flight<br>Privacy Policy</h1>
   </header>
-  <p class="sub">Last updated: December 20, 2026</p>
+  <p class="sub">Last updated: December 21, 2026</p>
   <p class="lang"><a href="../privacy.html" lang="ja">日本語</a> ・ <a href="support.html">Support</a></p>
 
   <section>
@@ -24,7 +24,7 @@
   <section>
     <h2>What the App reads</h2>
     <ul>
-      <li>From screenshots or photos you choose, text you share or paste (such as booking emails), Wallet boarding pass files and PDFs, the App reads the flight number, date, route, times, booking reference, ticket number, seat, class and passenger names.</li>
+      <li>From screenshots or photos you choose, text you share or paste (such as booking emails), Wallet boarding pass files and PDFs, the App reads the flight number, date, route, times, booking reference, ticket number, seat, class and passenger names. From screenshots of airline apps and Wallet boarding passes, it also reads the terminal, gate and boarding time.</li>
       <li>From Shinkansen and limited express booking emails, the App reads the train name, date, route (stations), times, booking reference, seats and car type.</li>
       <li>From hotel and rental car booking emails, the App reads the hotel or company name, dates and times, address, branches, room, car class, plan, booking reference, guest names, the URL of the page to view, change or cancel the booking, and the cancellation policy.</li>
       <li>Text recognition uses iOS (Vision), and the recognized text is organized by on-device rules and Apple Intelligence (an on-device model). Images and text are not sent anywhere.</li>
@@ -42,6 +42,7 @@
       <li>New departure and arrival times from delay notice emails</li>
       <li>Names you enter for yourself and your family, booking names (English and katakana), birthdays, frequent flyer numbers, the colors that tell people apart in the list, and reminder settings</li>
       <li>Payment deadlines written in booking e-mails (not sent when sharing with family)</li>
+      <li>Terminal, gate and boarding time (because they can change at the last minute, they are kept on this device only; they are not synced between your iPhone and iPad or sent to your family, and are deleted two days after the departure date)</li>
       <li>Your passport number and expiration date are stored in the keychain. While “Sync between iPhone and iPad” is on, they are also available on your own devices with the same Apple ID through iCloud Keychain (an Apple service, end-to-end encrypted). They are never sent to your family. Face ID is required to view them.</li>
     </ul>
     <p>These are kept in on-device storage shared by the App and its share extension. To show your next flight in the Home Screen and Lock Screen widgets, the flight number, date, route, times, seat and passengers of upcoming flights are also placed in on-device storage shared with the widget. If you also use FootPrints by the same developer, the flight number or train name, date, route (airports or stations) and times are also placed in on-device storage shared with FootPrints, to show your flights and trains in its trip plans.</p>
@@ -67,6 +68,8 @@
   <section>
     <h2>Airline apps and websites, booking pages</h2>
     <p>Only when you tap a button on a flight, the App opens the airline’s app or the airline’s booking page in an in-app browser. To find the booking, the booking reference, booking name, flight number, flight date and ticket number are entered into that page or its URL and sent to the airline. The airline’s privacy policy applies to its website.</p>
+    <p>When you open an ANA or JAL booking page in the in-app browser, the App reads the seat and class shown on the page and adds them to the same flight. Only the page’s text is read, and nothing is sent anywhere.</p>
+    <p>While “Check Seats on the Booking Site” in the flight status settings is on (it is on by default), for your own ANA and JAL flights in the next 90 days that have no seat, the App opens the same booking page out of sight when you open the App or pull down the list, reads the seat and adds it (at most once a day per flight). Only the same values as when you tap the button to open the booking (booking reference, booking name, flight number and flight date) are sent to the airline. Turn it off to stop this.</p>
     <p>When you add a boarding pass to Wallet from the airline’s website, the same pass is also saved to the flight in the App.</p>
     <p>When you tap Open in Safari on a flight, the values used to find the booking (booking reference, booking name, flight number, flight date and ticket number) are kept for 10 minutes in on-device storage that only the App and its Safari extension can read, and the extension enters them into the booking page of the ANA or JAL website opened in Safari. The extension runs only on the ANA and JAL booking pages (aswbe.ana.co.jp, booking.jal.co.jp); it does not read other pages or collect browsing history. It works only after you turn it on in Safari settings.</p>
     <p>When you tap View, Change or Cancel Booking on a hotel or rental car, the App opens the page written in the booking email. That company’s privacy policy applies to the page.</p>
@@ -79,7 +82,7 @@
 
   <section>
     <h2>Reminders and Calendar</h2>
-    <p>Reminders before a flight or a payment deadline are notifications scheduled on your device and are not sent anywhere. Add to Calendar only opens the iOS event screen; the App never reads your calendar.</p>
+    <p>Reminders before a flight, when boarding starts (only for flights you take) and before a payment deadline are notifications scheduled on your device and are not sent anywhere. Add to Calendar only opens the iOS event screen; the App never reads your calendar.</p>
   </section>
 
   <section>
@@ -87,7 +90,7 @@
     <p>The App does not communicate with the developer’s servers, and contains no advertising, analytics or tracking. Network access occurs only in these cases:</p>
     <ul>
       <li>When syncing between your iPhone and iPad, sharing flights with family, receiving shared flights, or backing up settings (your own iCloud)</li>
-      <li>When opening an airline’s website or a hotel or rental car booking page (each company)</li>
+      <li>When opening an airline’s website or a hotel or rental car booking page, or checking seats on the booking site (each company)</li>
       <li>When looking up flight status (FlightAware, only if you entered a key)</li>
     </ul>
   </section>
