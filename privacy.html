@@ -4,24 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Flight プライバシーポリシー</title>
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="My Flight（以下「本アプリ」）は、航空会社の予約のスクショ・メール・搭乗券・e チケット控えから便を読み取り、新幹線・特急、ホテル、レンタカーの予約のメールからも予約を読み取って、まとめて表示するアプリです。本アプリは、開発者や第三者が利用者の個人情報を収集することはありません。読み取りはすべて利用者の端末の中で行い、便の情報は端末と、利用者自身の iCloud に保存します。">
+<link rel="stylesheet" href="saka.css">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://flights.uphillia.com/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://flights.uphillia.com/privacy.html">
 <link rel="alternate" hreflang="en" href="https://flights.uphillia.com/en/privacy.html">
+<meta property="og:title" content="My Flight プライバシーポリシー">
+<meta property="og:description" content="My Flight（以下「本アプリ」）は、航空会社の予約のスクショ・メール・搭乗券・e チケット控えから便を読み取り、新幹線・特急、ホテル、レンタカーの予約のメールからも予約を読み取って、まとめて表示するアプリです。本アプリは、開発者や第三者が利用者の個人情報を収集することはありません。読み取りはすべて利用者の端末の中で行い、便の情報は端末と、利用者自身の iCloud に保存します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flights.uphillia.com/privacy.html">
+<meta property="og:image" content="https://flights.uphillia.com/icon.png">
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.png" alt="">
-    <h1>My Flight<br>プライバシーポリシー</h1>
-  </header>
-  <p class="sub">最終更新日: 2026年12月27日</p>
-  <p class="lang"><a href="en/privacy.html" lang="en">English</a> ・ <a href="support.html">サポート</a></p>
+<header class="top"><div class="wrap">
+  <a class="name" href="./"><img src="icon.png" alt="">My Flight</a>
+  <nav>
+    <a href="support.html">サポート</a>
+    <a href="privacy.html" aria-current="page">プライバシー</a>
+    <a href="en/privacy.html" lang="en">English</a>
+  </nav>
+</div></header>
 
-  <section>
+<main class="wrap page">
+  <header>
+    <h1>My Flight プライバシーポリシー</h1>
+    <p class="sub">最終更新日: 2026年12月27日</p>
+  </header>
+  <nav class="toc" aria-label="このページの内容"><ul>
+    <li><a href="#overview">概要</a></li>
+    <li><a href="#reads">読み取るもの</a></li>
+    <li><a href="#stored">端末に保存するもの</a></li>
+    <li><a href="#sync">iPhone と iPad の同期（iCloud）</a></li>
+    <li><a href="#backup">設定の控え（iCloud）</a></li>
+    <li><a href="#family">家族との共有（iCloud）</a></li>
+    <li><a href="#airlines">航空会社のアプリとサイト、予約のページ</a></li>
+    <li><a href="#flight-status">運航情報（FlightAware、任意）</a></li>
+    <li><a href="#reminders">お知らせとカレンダー</a></li>
+    <li><a href="#network">通信について</a></li>
+    <li><a href="#delete">データの削除</a></li>
+    <li><a href="#children">お子さまのプライバシー</a></li>
+    <li><a href="#changes">本ポリシーの変更</a></li>
+    <li><a href="#contact">お問い合わせ</a></li>
+  </ul></nav>
+  <div class="text">
+  <section id="overview">
     <h2>概要</h2>
     <p>My Flight（以下「本アプリ」）は、航空会社の予約のスクショ・メール・搭乗券・e チケット控えから便を読み取り、新幹線・特急、ホテル、レンタカーの予約のメールからも予約を読み取って、まとめて表示するアプリです。本アプリは、開発者や第三者が利用者の個人情報を収集することはありません。読み取りはすべて利用者の端末の中で行い、便の情報は端末と、利用者自身の iCloud に保存します。</p>
   </section>
 
-  <section>
+  <section id="reads">
     <h2>読み取るもの</h2>
     <ul>
       <li>利用者が選んだスクショ・写真、共有シートや貼り付けで渡された文（予約のメールなど）、Wallet の搭乗券のファイル、PDF から、便名・日付・区間・時刻・予約番号・航空券番号・座席・クラス・乗る人の名前を読み取ります。航空会社のアプリの画面のスクショと Wallet の搭乗券からは、ターミナル・搭乗口・搭乗開始の時刻も読み取ります。</li>
@@ -33,7 +65,7 @@
     </ul>
   </section>
 
-  <section>
+  <section id="stored">
     <h2>端末に保存するもの</h2>
     <ul>
       <li>便・列車・ホテル・レンタカーの情報（上記の項目とメモ）、Wallet の搭乗券のファイル</li>
@@ -48,17 +80,17 @@
     <p>これらは本アプリと、共有シートの拡張機能が使う端末内の保存領域に置きます。ホーム画面とロック画面のウィジェットに次の便を出すため、これからの便の便名・日付・区間・時刻・座席・乗る人を、ウィジェットと共有する端末内の保存領域にも置きます。同じ開発者の FootPrints を入れている場合は、旅の予定に便と列車を出すために、便名・列車名・日付・区間（空港・駅）・時刻を FootPrints と共有する端末内の保存領域にも置きます。</p>
   </section>
 
-  <section>
+  <section id="sync">
     <h2>iPhone と iPad の同期（iCloud）</h2>
     <p>「家族と共有」の「iPhone と iPad で同期する」がオンのとき（最初からオン）、便・列車・ホテル・レンタカーの情報を、上記の端末に保存するもの（搭乗券のファイル、チェックインのコードと写真、予約のページの URL、キャンセルポリシー、支払い期限、家族に共有しない予約も含む）ごと、利用者の iCloud の非公開データベースに置き、同じ Apple ID の iPhone・iPad の間で同期します。家族との共有とは別の領域で、家族や、開発者を含む第三者が見ることはできません。オフにすると、その端末は iCloud と同期しません。</p>
   </section>
 
-  <section>
+  <section id="backup">
     <h2>設定の控え（iCloud）</h2>
     <p>本アプリを削除して入れ直したときに戻せるように、自分と家族の名前、人ごとの情報（予約の名前・生年月日・マイレージの会員番号・一覧の色）を、利用者の iCloud のキー・値ストア（Apple の仕組み）にも控えます。開発者を含む第三者が見ることはできません。パスポートの番号は控えません。同じ Apple ID の iPhone・iPad では、これらの設定も同じものになります。</p>
   </section>
 
-  <section>
+  <section id="family">
     <h2>家族との共有（iCloud）</h2>
     <p>「家族と共有」で家族を招待した場合だけ、自分の便・列車・ホテル・レンタカー（上記の情報。搭乗券のファイル、支払い期限、予約の確認のページの URL、キャンセルポリシー、チェックインのコードと写真は除く。「家族に共有しない」にした予約も送らず、前に送っていれば家族の領域から消します）を利用者の iCloud の非公開データベースに置き、Apple の iCloud の共有の仕組み（CloudKit の共有）で、招待した人にだけ読み取り専用で見せます。「全員の予約を共有する」で招待した人には、これらの予約を全部見せます。開発者を含む第三者がこの内容を見ることはできません。共有を始めるまでは家族の領域に便を送りません。本アプリを入れ直したときは、「家族と共有」の「iCloud から自分の予約を戻す」で、iCloud に置いた自分の便などを端末に戻せます。</p>
     <p>「人を選んで共有する」では、共有先ごとに選んだ人が乗る・泊まる予約だけの写しを、共有先ごとに分けた領域に置いて、招待した人に見せます。選んでいない人が一緒の予約では、その人の名前と座席、予約番号・航空券番号・メモ、ホテルの部屋とプランを送りません（同じ予約番号の別の便に選んでいない人がいるときも、予約番号・航空券番号・メモは送りません）。乗る人・泊まる人が入っていない予約は送りません。共有先の設定（見分けるための名前、選んだ人、送っている端末の印）は、だれとも共有しない利用者の iCloud の非公開の領域に置きます。共有をやめると、その共有先の予約を iCloud から消します。</p>
@@ -66,7 +98,7 @@
     <p>家族から共有を受けた場合は、共有された便を端末に保存して表示します。受け取りはいつでもやめられ、やめると共有された便は端末から消えます。</p>
   </section>
 
-  <section>
+  <section id="airlines">
     <h2>航空会社のアプリとサイト、予約のページ</h2>
     <p>便の画面のボタンを押したときだけ、航空会社のアプリを開くか、航空会社のサイトの予約の確認のページを本アプリの中のブラウザで開きます。このとき、予約を探すために、予約番号・予約の名前・便名・搭乗日・航空券番号を、そのページの入力欄や URL に入れて航空会社に送ります。航空会社のサイトでの情報の扱いは、各航空会社のプライバシーポリシーに従います。</p>
     <p>本アプリの中のブラウザで ANA・JAL の予約のページを開いたときは、そのページに出ている便名・日付・区間・時刻（遅れを含む）・座席・クラスを読み、同じ予約の便の時刻と座席を直します。便が変わっているときは、入れ替えるかどうかを確かめてから直します。ANA のページでは、座席を読むために「サービス」のタブを自動で 1 回開いて戻します（「座席を予約のサイトで確かめる」がオンのとき）。読むのはページの文字だけで、外部には送りません。予約や座席を変える操作はしません。</p>
@@ -77,17 +109,17 @@
     <p>ホテル・レンタカーの「予約の確認・変更・キャンセル」を押したときは、メールに書かれていたそのページを開きます。そのページでの情報の扱いは、各社のプライバシーポリシーに従います。</p>
   </section>
 
-  <section>
+  <section id="flight-status">
     <h2>運航情報（FlightAware、任意）</h2>
     <p>利用者が自分の FlightAware AeroAPI のキーを入れた場合だけ、時刻などが空いている便と、出発が近い便（出発の 24 時間前から）について、便名と日付を FlightAware に送り、出発・到着の時刻や空港、出発のターミナルと搭乗口を受け取ります。ターミナルと搭乗口は、本アプリを閉じている間にも iOS のバックグラウンド更新で調べることがあります。自動で調べるかどうかは「運航情報」の画面で切り替えられます。名前や予約番号は送りません。キーはキーチェーンに保存します（「iPhone と iPad で同期する」がオンなら iCloud キーチェーンで利用者自身の端末にも入ります）。FlightAware での情報の扱いは、FlightAware のプライバシーポリシーに従います。</p>
   </section>
 
-  <section>
+  <section id="reminders">
     <h2>お知らせとカレンダー</h2>
     <p>出発の前の日や出発前、搭乗が始まるころ（自分が乗る便だけ）、支払い期限の前、搭乗口が変わったとき（自分が乗る便だけ）のお知らせは、端末の中で出す通知で、外部には送りません。「カレンダーに入れる」は iOS の予定の画面を開くだけで、本アプリがカレンダーを読むことはありません。</p>
   </section>
 
-  <section>
+  <section id="network">
     <h2>通信について</h2>
     <p>本アプリは、開発者のサーバと通信しません。広告、アクセス解析、トラッキングの仕組みも含みません。通信が発生するのは次の場合だけです。</p>
     <ul>
@@ -97,27 +129,35 @@
     </ul>
   </section>
 
-  <section>
+  <section id="delete">
     <h2>データの削除</h2>
     <p>便の情報は端末内にあり、本アプリを削除すると消えます。iPhone と iPad の同期や、家族と共有するために iCloud に置いた便は、「家族と共有」で共有をやめるか、「設定 &gt; [ご自身の名前] &gt; iCloud &gt; ストレージを管理」から削除できます（設定の控えも、ここで本アプリのデータを削除すると消えます）。</p>
   </section>
 
-  <section>
+  <section id="children">
     <h2>お子さまのプライバシー</h2>
     <p>本アプリは個人情報を収集しないため、13歳未満の方の情報を収集することもありません。</p>
   </section>
 
-  <section>
+  <section id="changes">
     <h2>本ポリシーの変更</h2>
     <p>内容を変更する場合は、このページを更新し、最終更新日を改めます。</p>
   </section>
 
-  <section>
+  <section id="contact">
     <h2>お問い合わせ</h2>
     <p><a href="mailto:support@uphillia.com">support@uphillia.com</a></p>
   </section>
-
-  <footer>© 2026 uphillia</footer>
+  </div>
 </main>
+
+<div class="ridge"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C30 90 38 78 54 42S80 12 100 10V101H0Z"/></svg></div>
+<footer class="foot ground"><div class="wrap">
+  <span>© 2026 uphillia</span>
+  <ul aria-label="ほかに作ったもの">
+    <li><a href="https://footprints.uphillia.com/">FootPrints</a></li>
+    <li><a href="https://trail.uphillia.com/">かわのーと</a></li>
+  </ul>
+</div></footer>
 </body>
 </html>

@@ -4,26 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Flight Support</title>
-<link rel="stylesheet" href="../style.css">
+<meta name="description" content="Collect your and your family’s flights, Shinkansen trains, hotels and rental cars from booking screenshots, emails and boarding passes">
+<link rel="stylesheet" href="../saka.css">
+<link rel="icon" href="../icon.png">
+<link rel="canonical" href="https://flights.uphillia.com/en/support.html">
 <link rel="alternate" hreflang="ja" href="https://flights.uphillia.com/support.html">
+<link rel="alternate" hreflang="en" href="https://flights.uphillia.com/en/support.html">
+<meta property="og:title" content="My Flight Support">
+<meta property="og:description" content="Collect your and your family’s flights, Shinkansen trains, hotels and rental cars from booking screenshots, emails and boarding passes">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flights.uphillia.com/en/support.html">
+<meta property="og:image" content="https://flights.uphillia.com/icon.png">
 </head>
 <body>
-<main>
-  <header>
-    <img src="../icon.png" alt="">
-    <h1>My Flight<br>Support</h1>
-  </header>
-  <p class="sub">Collect your and your family’s flights, Shinkansen trains, hotels and rental cars from booking screenshots, emails and boarding passes</p>
-  <p class="lang"><a href="../support.html" lang="ja">日本語</a> ・ <a href="privacy.html">Privacy Policy</a></p>
+<header class="top"><div class="wrap">
+  <a class="name" href="./"><img src="../icon.png" alt="">My Flight</a>
+  <nav>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../support.html" lang="ja">日本語</a>
+  </nav>
+</div></header>
 
-  <section>
+<main class="wrap page">
+  <header>
+    <h1>My Flight Support</h1>
+    <p class="sub">Collect your and your family’s flights, Shinkansen trains, hotels and rental cars from booking screenshots, emails and boarding passes</p>
+  </header>
+  <nav class="toc" aria-label="On this page"><ul>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#add">Adding flights</a></li>
+    <li><a href="#trains-hotels-cars">Shinkansen, hotels and rental cars</a></li>
+    <li><a href="#email">Importing booking emails automatically</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul></nav>
+  <div class="text">
+  <section id="contact">
     <h2>Contact</h2>
     <p>Please send bug reports and requests to:</p>
     <p><a href="mailto:support@uphillia.com">support@uphillia.com</a></p>
     <p>If a booking couldn’t be read, a screenshot or text with names and booking numbers hidden helps us look into it.</p>
   </section>
 
-  <section>
+  <section id="add">
     <h2>Adding flights</h2>
     <ul>
       <li><strong>Screenshots</strong>: Take a screenshot of the booking details in an airline’s app or website, then share it to “My Flight” or choose it with + → Read from Screenshots.</li>
@@ -35,7 +58,7 @@
     <p>You can check and correct the results before adding them. Text recognition happens on your device.</p>
   </section>
 
-  <section>
+  <section id="trains-hotels-cars">
     <h2>Shinkansen, hotels and rental cars</h2>
     <ul>
       <li><strong>Shinkansen and limited express</strong>: Share or paste booking emails from EX (smartEX) and Ekinet just like flight emails, and the trains appear in the same list as your flights. Change emails update the train, and refund emails move it to Canceled Flights. Because these emails don’t include passenger names, choose the passengers and each person’s seat with Edit on the train.</li>
@@ -45,7 +68,7 @@
     </ul>
   </section>
 
-  <section>
+  <section id="email">
     <h2>Importing booking emails automatically</h2>
     <p>With a personal automation in the Shortcuts app, flights can be added automatically when a booking email arrives.</p>
     <ol>
@@ -56,61 +79,119 @@
     <p>Flights are added only from emails that contain your name or a registered family member’s name. Cancellation emails move the flight to Canceled Flights.</p>
   </section>
 
-  <section>
+  <section id="faq">
     <h2>FAQ</h2>
-    <p><strong>The arrival time or other fields are empty.</strong><br>
-    Fields that aren’t in the text you passed stay empty. Open the flight and choose … → Edit to fill them in. If you have a FlightAware AeroAPI key, enter it in … → Flight Status to look up empty fields by flight number and date (optional).</p>
-    <p><strong>I want my family to see my flights.</strong><br>
-    Invite them with … → Share with Family, which uses iCloud sharing. Invited people can only view your flights; they can’t edit or delete them. People invited with Share Everyone’s Bookings see all bookings; people invited with Share by Person see only the bookings of the people you selected.</p>
-    <p><strong>Can I show different bookings to different people?</strong><br>
-    Yes. In … → Share with Family, tap Add Share under Share by Person, select the people to show, and send the invitation. You can make as many shares as you like and change the people later. If someone you did not select is on the same booking, their name and seat, the booking reference, ticket numbers and notes are not sent. Bookings with no passenger or guest entered do not appear. People invited with Share Everyone’s Bookings see everything, so remove them from that share first if you want to show them less. One device sends the shares; after changing or reinstalling, tap Send from This Device.</p>
-    <p><strong>I want to open a booking in Safari and pay with saved cards or Apple Pay.</strong><br>
-    Tap Open in Safari on a flight to open the ANA or JAL booking in Safari. If you turn on My Flight in Settings &gt; Apps &gt; Safari &gt; Extensions, your booking reference and name are filled in on Safari too (only on the ANA and JAL booking pages, within 10 minutes after tapping Open in Safari).</p>
-    <p><strong>What do the airline website buttons do?</strong><br>
-    They open the airline’s booking page inside the app. If you enter your booking name in Me &amp; Family, the page opens with your name and booking reference filled in. Use of the airline’s website is subject to the airline’s terms.</p>
-    <p><strong>Where is my passport number stored?</strong><br>
-    In the keychain. While “Sync between iPhone and iPad” is on, it is also available on your iPhone and iPad with the same Apple ID through iCloud Keychain. It is never sent to your family. Face ID is required to view it.</p>
-    <p><strong>The seat is missing.</strong><br>
-    If you choose a seat after booking, the airline may not send an email about it. For ANA and JAL flights, the App opens the booking site out of sight when you open the App or pull down the list, reads the seat and adds it (your own flights in the next 90 days, once a day per flight; right away when you pull down the list or erase a seat). Opening the booking page with the button on a flight also adds the seat shown there. You can turn this off with “Check Seats on the Booking Site” in … → Flight Status.</p>
-    <p><strong>The seat I changed after check-in isn’t added.</strong><br>
-    With ANA, a seat changed in the app after online check-in may not appear on the booking site, which can keep showing the previous seat. Share a screenshot of the ANA app or the new Wallet boarding pass, or change the seat with Edit on the flight. Once an ANA booking is checked in, the App does not overwrite a seat you already have with the one on the site.</p>
-    <p><strong>I want to see the gate.</strong><br>
-    The gate is not shown on booking pages, so share a screenshot of the ANA or JAL app (the ANA home screen, or JAL’s next flight or flight details) or the Wallet boarding pass. The App reads the terminal, gate and boarding time and shows them on the flight and in the boarding reminder. If you have entered a FlightAware AeroAPI key, the App also looks up the terminal and gate from 24 hours before departure (only for flights FlightAware has data for; turn it on or off in Flight Status). If the gate has changed, you get a notification for flights you take (turn it on or off in Reminders). Before the gate is assigned (shown as “-”), only the terminal is added, so share it again once the gate is set. The gate and related details stay on this device and are not sent to your family or your other devices.</p>
-    <p><strong>I changed my flight, but the old one is still there.</strong><br>
-    Some bookings, such as those made through your company, do not send an email when they change. For your own ANA and JAL flights, tap Check for Changes on the flight. The App opens the booking site out of sight (it can take about 40 seconds) and offers Replace if the flight has changed. Delayed times (ANA) and the seat are updated without asking. The same happens when you open the booking site with the button on the flight. If you don’t see Check for Changes, enter your booking name in Me &amp; Family and the booking reference on the flight. If the booking can’t be read, take screenshots of the new booking on the airline’s site or app and share them with My Flight (if it takes several, include the screen that shows the booking reference). If the earlier flight of the same booking is found, you will see Replace. If the App cannot tell, the earlier flight appears under “Did You Change Flights?”; turn it on to replace it.</p>
-    <p><strong>I want to give a family member their boarding pass.</strong><br>
-    If a Wallet boarding pass is attached to the flight, tap Share Boarding Pass on the flight to send it with AirDrop or Messages. The recipient can open it and add it to their own Wallet. The button does not appear for passes the airline does not allow to be shared. A boarding pass contains the name, booking reference and boarding code, so send it only to the passenger.</p>
-    <p><strong>Can I be reminded when boarding starts?</strong><br>
-    For flights you take, a reminder comes 30 minutes before departure for international flights and 20 minutes before for domestic flights in Japan (from the delayed time if there is one). Turn it on or off with “Remind When Boarding Starts” in … → Reminders.</p>
-    <p><strong>Is there a widget?</strong><br>
-    Yes. Widgets for the Home Screen (small and medium) and the Lock Screen show your next flight. Touch and hold the Home Screen or Lock Screen and choose Edit to add one. Your own flights are shown first, and tapping a flight opens it in the app.</p>
-    <p><strong>A payment deadline is shown.</strong><br>
-    When you import a booking e-mail sent before payment (ANA’s holding deadline or JAL’s purchase deadline), the deadline appears in the list and on the flight, and you get reminders 1 day and 3 hours before it. It disappears when you import the purchase e-mail or a ticket number is added, or when you tap “Paid (clear deadline)” on the flight. If the deadline passes without payment, the airline cancels the booking, so the flight moves to Canceled Flights (ANA doesn’t send an e-mail for this).</p>
-    <p><strong>I changed my booking.</strong><br>
-    When you import a booking change e-mail (JAL’s “before change” and “after change”), the people who changed are removed from the old flight, and the new flight is added with the new booking reference.</p>
-    <p><strong>Can each family member have a color?</strong><br>
-    Open a person in … → Me &amp; Family and choose a color. The name tags in the list use that color. Colors are also kept in your iCloud together with names and other details.</p>
-    <p><strong>Can the icon change between day and night?</strong><br>
-    Choose Sky (Day &amp; Night) in … → Change Icon. Then touch and hold an empty area of the Home Screen, tap Edit → Customize → Dark → Auto, and turn on Automatic in Settings → Display &amp; Brightness. iOS switches between the day and night pictures (other apps’ icons also turn dark at night).</p>
-    <p><strong>Do canceled and past flights stay?</strong><br>
-    Flights you’ve taken stay in Past forever. Canceled flights are removed 1 week after they were canceled.</p>
-    <p><strong>My flights disappeared after reinstalling the app.</strong><br>
-    The names and details of you and your family come back automatically from your iCloud. While “Sync between iPhone and iPad” is on, flights, hotels and rental cars also come back automatically from iCloud (including boarding passes). If it was off, bookings sent to iCloud with Share with Family can be brought back with Restore My Bookings from iCloud in Share with Family (boarding passes, payment deadlines, booking page URLs, cancellation policies and check-in items are not restored in that case).</p>
-    <p><strong>Can I use it on iPad or iPhone Duo?</strong><br>
-    Yes. On wide screens such as iPad or an unfolded iPhone Duo, the list is shown on the left and the flight on the right. Landscape is supported too.</p>
-    <p><strong>I want to see the same bookings on my iPhone and iPad.</strong><br>
-    If they are signed in with the same Apple ID, bookings sync through your iCloud (on by default). You can turn it off with “Sync between iPhone and iPad” in … &gt; Share with Family (from the next launch). Changes may take a while to arrive.</p>
-    <p><strong>I don’t want my family to see a booking.</strong><br>
-    Turn on Don’t Share with Family on the booking. It won’t appear in your family’s My Flight even while you share, and it is removed if it was sent before.</p>
-    <p><strong>I want my family to be able to open bookings on airline websites too.</strong><br>
-    Turn on “Also send info about you and your family” in Share with Family to send name spellings, birthdays, member numbers and colors to your family’s My Flight (off by default; passports are never sent).</p>
-    <p><strong>I want to keep a hotel’s check-in QR code.</strong><br>
-    Add a code or a photo of a QR code under Check-in on a hotel or rental car. Choose it from Photos or paste a copied screenshot. Tap it to show it full screen at full brightness. It is never sent to your family.</p>
-    <p><strong>Is this an airline’s app?</strong><br>
-    No. My Flight is developed independently and is not affiliated with any airline, railway, hotel or rental car company.</p>
+    <details>
+      <summary>The arrival time or other fields are empty.</summary>
+      <p>Fields that aren’t in the text you passed stay empty. Open the flight and choose … → Edit to fill them in. If you have a FlightAware AeroAPI key, enter it in … → Flight Status to look up empty fields by flight number and date (optional).</p>
+    </details>
+    <details>
+      <summary>I want my family to see my flights.</summary>
+      <p>Invite them with … → Share with Family, which uses iCloud sharing. Invited people can only view your flights; they can’t edit or delete them. People invited with Share Everyone’s Bookings see all bookings; people invited with Share by Person see only the bookings of the people you selected.</p>
+    </details>
+    <details>
+      <summary>Can I show different bookings to different people?</summary>
+      <p>Yes. In … → Share with Family, tap Add Share under Share by Person, select the people to show, and send the invitation. You can make as many shares as you like and change the people later. If someone you did not select is on the same booking, their name and seat, the booking reference, ticket numbers and notes are not sent. Bookings with no passenger or guest entered do not appear. People invited with Share Everyone’s Bookings see everything, so remove them from that share first if you want to show them less. One device sends the shares; after changing or reinstalling, tap Send from This Device.</p>
+    </details>
+    <details>
+      <summary>I want to open a booking in Safari and pay with saved cards or Apple Pay.</summary>
+      <p>Tap Open in Safari on a flight to open the ANA or JAL booking in Safari. If you turn on My Flight in Settings &gt; Apps &gt; Safari &gt; Extensions, your booking reference and name are filled in on Safari too (only on the ANA and JAL booking pages, within 10 minutes after tapping Open in Safari).</p>
+    </details>
+    <details>
+      <summary>What do the airline website buttons do?</summary>
+      <p>They open the airline’s booking page inside the app. If you enter your booking name in Me &amp; Family, the page opens with your name and booking reference filled in. Use of the airline’s website is subject to the airline’s terms.</p>
+    </details>
+    <details>
+      <summary>Where is my passport number stored?</summary>
+      <p>In the keychain. While “Sync between iPhone and iPad” is on, it is also available on your iPhone and iPad with the same Apple ID through iCloud Keychain. It is never sent to your family. Face ID is required to view it.</p>
+    </details>
+    <details>
+      <summary>The seat is missing.</summary>
+      <p>If you choose a seat after booking, the airline may not send an email about it. For ANA and JAL flights, the App opens the booking site out of sight when you open the App or pull down the list, reads the seat and adds it (your own flights in the next 90 days, once a day per flight; right away when you pull down the list or erase a seat). Opening the booking page with the button on a flight also adds the seat shown there. You can turn this off with “Check Seats on the Booking Site” in … → Flight Status.</p>
+    </details>
+    <details>
+      <summary>The seat I changed after check-in isn’t added.</summary>
+      <p>With ANA, a seat changed in the app after online check-in may not appear on the booking site, which can keep showing the previous seat. Share a screenshot of the ANA app or the new Wallet boarding pass, or change the seat with Edit on the flight. Once an ANA booking is checked in, the App does not overwrite a seat you already have with the one on the site.</p>
+    </details>
+    <details>
+      <summary>I want to see the gate.</summary>
+      <p>The gate is not shown on booking pages, so share a screenshot of the ANA or JAL app (the ANA home screen, or JAL’s next flight or flight details) or the Wallet boarding pass. The App reads the terminal, gate and boarding time and shows them on the flight and in the boarding reminder. If you have entered a FlightAware AeroAPI key, the App also looks up the terminal and gate from 24 hours before departure (only for flights FlightAware has data for; turn it on or off in Flight Status). If the gate has changed, you get a notification for flights you take (turn it on or off in Reminders). Before the gate is assigned (shown as “-”), only the terminal is added, so share it again once the gate is set. The gate and related details stay on this device and are not sent to your family or your other devices.</p>
+    </details>
+    <details>
+      <summary>I changed my flight, but the old one is still there.</summary>
+      <p>Some bookings, such as those made through your company, do not send an email when they change. For your own ANA and JAL flights, tap Check for Changes on the flight. The App opens the booking site out of sight (it can take about 40 seconds) and offers Replace if the flight has changed. Delayed times (ANA) and the seat are updated without asking. The same happens when you open the booking site with the button on the flight. If you don’t see Check for Changes, enter your booking name in Me &amp; Family and the booking reference on the flight. If the booking can’t be read, take screenshots of the new booking on the airline’s site or app and share them with My Flight (if it takes several, include the screen that shows the booking reference). If the earlier flight of the same booking is found, you will see Replace. If the App cannot tell, the earlier flight appears under “Did You Change Flights?”; turn it on to replace it.</p>
+    </details>
+    <details>
+      <summary>I want to give a family member their boarding pass.</summary>
+      <p>If a Wallet boarding pass is attached to the flight, tap Share Boarding Pass on the flight to send it with AirDrop or Messages. The recipient can open it and add it to their own Wallet. The button does not appear for passes the airline does not allow to be shared. A boarding pass contains the name, booking reference and boarding code, so send it only to the passenger.</p>
+    </details>
+    <details>
+      <summary>Can I be reminded when boarding starts?</summary>
+      <p>For flights you take, a reminder comes 30 minutes before departure for international flights and 20 minutes before for domestic flights in Japan (from the delayed time if there is one). Turn it on or off with “Remind When Boarding Starts” in … → Reminders.</p>
+    </details>
+    <details>
+      <summary>Is there a widget?</summary>
+      <p>Yes. Widgets for the Home Screen (small and medium) and the Lock Screen show your next flight. Touch and hold the Home Screen or Lock Screen and choose Edit to add one. Your own flights are shown first, and tapping a flight opens it in the app.</p>
+    </details>
+    <details>
+      <summary>A payment deadline is shown.</summary>
+      <p>When you import a booking e-mail sent before payment (ANA’s holding deadline or JAL’s purchase deadline), the deadline appears in the list and on the flight, and you get reminders 1 day and 3 hours before it. It disappears when you import the purchase e-mail or a ticket number is added, or when you tap “Paid (clear deadline)” on the flight. If the deadline passes without payment, the airline cancels the booking, so the flight moves to Canceled Flights (ANA doesn’t send an e-mail for this).</p>
+    </details>
+    <details>
+      <summary>I changed my booking.</summary>
+      <p>When you import a booking change e-mail (JAL’s “before change” and “after change”), the people who changed are removed from the old flight, and the new flight is added with the new booking reference.</p>
+    </details>
+    <details>
+      <summary>Can each family member have a color?</summary>
+      <p>Open a person in … → Me &amp; Family and choose a color. The name tags in the list use that color. Colors are also kept in your iCloud together with names and other details.</p>
+    </details>
+    <details>
+      <summary>Can the icon change between day and night?</summary>
+      <p>Choose Sky (Day &amp; Night) in … → Change Icon. Then touch and hold an empty area of the Home Screen, tap Edit → Customize → Dark → Auto, and turn on Automatic in Settings → Display &amp; Brightness. iOS switches between the day and night pictures (other apps’ icons also turn dark at night).</p>
+    </details>
+    <details>
+      <summary>Do canceled and past flights stay?</summary>
+      <p>Flights you’ve taken stay in Past forever. Canceled flights are removed 1 week after they were canceled.</p>
+    </details>
+    <details>
+      <summary>My flights disappeared after reinstalling the app.</summary>
+      <p>The names and details of you and your family come back automatically from your iCloud. While “Sync between iPhone and iPad” is on, flights, hotels and rental cars also come back automatically from iCloud (including boarding passes). If it was off, bookings sent to iCloud with Share with Family can be brought back with Restore My Bookings from iCloud in Share with Family (boarding passes, payment deadlines, booking page URLs, cancellation policies and check-in items are not restored in that case).</p>
+    </details>
+    <details>
+      <summary>Can I use it on iPad or iPhone Duo?</summary>
+      <p>Yes. On wide screens such as iPad or an unfolded iPhone Duo, the list is shown on the left and the flight on the right. Landscape is supported too.</p>
+    </details>
+    <details>
+      <summary>I want to see the same bookings on my iPhone and iPad.</summary>
+      <p>If they are signed in with the same Apple ID, bookings sync through your iCloud (on by default). You can turn it off with “Sync between iPhone and iPad” in … &gt; Share with Family (from the next launch). Changes may take a while to arrive.</p>
+    </details>
+    <details>
+      <summary>I don’t want my family to see a booking.</summary>
+      <p>Turn on Don’t Share with Family on the booking. It won’t appear in your family’s My Flight even while you share, and it is removed if it was sent before.</p>
+    </details>
+    <details>
+      <summary>I want my family to be able to open bookings on airline websites too.</summary>
+      <p>Turn on “Also send info about you and your family” in Share with Family to send name spellings, birthdays, member numbers and colors to your family’s My Flight (off by default; passports are never sent).</p>
+    </details>
+    <details>
+      <summary>I want to keep a hotel’s check-in QR code.</summary>
+      <p>Add a code or a photo of a QR code under Check-in on a hotel or rental car. Choose it from Photos or paste a copied screenshot. Tap it to show it full screen at full brightness. It is never sent to your family.</p>
+    </details>
+    <details>
+      <summary>Is this an airline’s app?</summary>
+      <p>No. My Flight is developed independently and is not affiliated with any airline, railway, hotel or rental car company.</p>
+    </details>
   </section>
-
-  <footer>© 2026 uphillia</footer>
+  </div>
 </main>
+
+<div class="ridge"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C30 90 38 78 54 42S80 12 100 10V101H0Z"/></svg></div>
+<footer class="foot ground"><div class="wrap">
+  <span>© 2026 uphillia</span>
+  <ul aria-label="Also by uphillia">
+    <li><a href="https://footprints.uphillia.com/en/support.html">FootPrints</a></li>
+    <li><a href="https://trail.uphillia.com/">Blog (Japanese)</a></li>
+  </ul>
+</div></footer>
 </body>
 </html>
